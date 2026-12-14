@@ -66,3 +66,4 @@ Migration scripts handle schema changes; data-preserving changes use the generat
 Redgate SQL Change Automation is a trademark of Redgate Software Ltd. SQL Server is a trademark of Microsoft Corporation. This page is an independent quick-start reference and is not affiliated with or endorsed by Redgate.
 
 <!-- m:a17e725e5a -->
+
